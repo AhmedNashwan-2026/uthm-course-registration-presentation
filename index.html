@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UTHM Course Registration System | Group 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-1"></div>
+  <div class="ambient ambient-2"></div>
+  <div class="ambient ambient-3"></div>
+
+  <div class="deck-shell">
+    <div class="progress-wrap"><div id="progressBar"></div></div>
+
+    <header class="global-topbar">
+      <div class="brand-left">
+        <span class="tiny-kicker">BIK10503 • SOFTWARE DEVELOPMENT</span>
+      </div>
+      <div class="brand-right"></div>
+    </header>
+
+    <main id="deck">
+      <!-- Slide 1 -->
+      <section class="slide active" data-title="Cover">
+        <img class="corner-logo" src="assets/logo.png" alt="UTHM Logo" />
+        <div class="slide-grid cover-grid">
+          <div class="cover-copy animate">
+            <div class="eyebrow">GROUP PROJECT PRESENTATION</div>
+            <h1>UTHM Course <span>Registration</span> System</h1>
+            <p class="lead">
+              The system manages student records, course records, and registration records using a menu-driven Java console interface. It supports inserting, removing, listing, and searching records in an organized way.
+            </p>
+
+            <div class="meta-row">
+              <div class="meta-card">
+                <span class="label">Course</span>
+                <span class="value">BIK10503 Software Development</span>
+              </div>
+              <div class="meta-card">
+                <span class="label">Group</span>
+                <span class="value">Group 1</span>
+              </div>
+              <div class="meta-card">
+                <span class="label">Lecturer</span>
+                <span class="value">Dr. Nur Ariffin Bin Mohd Zin</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cover-panel animate">
+            <div class="panel chrome-panel">
+              <div class="panel-top">
+                <span class="dot gold"></span>
+                <span class="dot red"></span>
+                <span class="dot white"></span>
+                <span class="filename">system_summary.java</span>
+              </div>
+              <div class="code-box">
+<pre><code><span class="code-comment">// Project Focus</span>
+<span class="code-type">System</span> : UTHM Course Registration System
+<span class="code-type">Language</span> : Java
+<span class="code-type">Paradigm</span> : Object-Oriented Programming
+<span class="code-type">Storage</span> : Arrays
+<span class="code-type">UI</span> : Console-Based Menu
+
+<span class="code-comment">// Core Entities</span>
+Person  <span class="code-arrow">→</span> Student
+Course
+Registration
+CourseRegistrationSystem
+Main
+
+<span class="code-comment">// Key Operations</span>
+add <span class="code-divider">|</span> remove <span class="code-divider">|</span> list <span class="code-divider">|</span> search
+register <span class="code-divider">|</span> validate <span class="code-divider">|</span> report</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 2 -->
+      <section class="slide" data-title="Group Members">
+        <img class="corner-logo" src="assets/logo.png" alt="UTHM Logo" />
+        <div class="section-intro animate">
+          <div class="eyebrow">SLIDE 02</div>
+          <h2>Group <span>Members</span></h2>
+          <p>Each member will take part in the presentation and explain a specific part of the system.</p>
+        </div>
+
+        <div class="members-grid animate">
+          <article class="member-card feature-gold">
+            <div class="member-photo-wrap"><img src="assets/members/abdul-razie.jpg" alt="Abdul Razie Bin Rosdi"></div>
+            <div class="member-text">
+              <h3>Abdul Razie Bin Rosdi</h3>
+              <p>AI250189</p>
+            </div>
+          </article>
+
+          <article class="member-card feature-red">
+            <div class="member-photo-wrap"><img src="assets/members/muhammad-faizan.jpg" alt="Muhammad Faizan Bin Abdullah"></div>
+            <div class="member-text">
+              <h3>Muhammad Faizan Bin Abdullah</h3>
+              <p>AI250056</p>
+            </div>
+          </article>
+
+          <article class="member-card feature-gold">
+            <div class="member-photo-wrap"><img src="assets/members/muhammad-nur-hisan.jpg" alt="Muhammad Nur Hisan Bin Md Abdu"></div>
+            <div class="member-text">
+              <h3>Muhammad Nur Hisan Bin Md Abdu</h3>
+              <p>AI250198</p>
+            </div>
+          </article>
+
+          <article class="member-card feature-red">
+            <div class="member-photo-wrap"><img src="assets/members/muhammad-haziq.jpg" alt="Muhammad Haziq Hakim Bin Muhammad"></div>
+            <div class="member-text">
+              <h3>Muhammad Haziq Hakim Bin Muhammad</h3>
+              <p>AI250193</p>
+            </div>
+          </article>
+
+          <article class="member-card feature-gold">
+            <div class="member-photo-wrap"><img src="assets/members/muhammad-irfan.jpg" alt="Muhammad Irfan Bin Ahmad Mashuri"></div>
+            <div class="member-text">
+              <h3>Muhammad Irfan Bin Ahmad Mashuri</h3>
+              <p>AI250148</p>
+            </div>
+          </article>
+
+          <article class="member-card feature-red">
+            <div class="member-photo-wrap"><img src="assets/members/ahmed-nashwan.jpg" alt="Ahmed Nashwan Ahmed Al-Maswary"></div>
+            <div class="member-text">
+              <h3>Ahmed Nashwan Ahmed Al-Maswary</h3>
+              <p>AI250001</p>
+            </div>
+          </article>
+
+          <article class="member-card feature-gold">
+            <div class="member-photo-wrap"><img src="assets/members/muhammad-irsyad.jpg" alt="Muhammad Irsyad Ilmi Bin Rosli"></div>
+            <div class="member-text">
+              <h3>Muhammad Irsyad Ilmi Bin Rosli</h3>
+              <p>CI250075</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Slide 3 -->
+      <section class="slide" data-title="Introduction">
+        <img class="corner-logo" src="assets/logo.png" alt="UTHM Logo" />
+        <div class="section-intro animate">
+          <div class="eyebrow">SLIDE 03</div>
+          <h2>Introduction & <span>System Overview</span></h2>
+          <p>A concise explanation of what the project is and what it does.</p>
+        </div>
+
+        <div class="two-col-layout">
+          <div class="panel glass-panel animate">
+            <h3 class="panel-title">What is this system?</h3>
+            <ul class="bullet-list">
+              <li>A Java console-based application developed for UTHM course registration management.</li>
+              <li>It manages <strong>student records</strong>, <strong>course records</strong>, and <strong>registration records</strong>.</li>
+              <li>It provides functions to <strong>insert</strong>, <strong>remove</strong>, <strong>list</strong>, and <strong>search</strong> records.</li>
+              <li>It uses a menu-driven interface so the user can perform all actions step by step.</li>
+            </ul>
+          </div>
+
+          <div class="panel chrome-panel animate">
+            <div class="panel-top">
+              <span class="dot gold"></span>
+              <span class="dot red"></span>
+              <span class="dot white"></span>
+              <span class="filename">core_scope.txt</span>
+            </div>
+            <div class="feature-stack">
+              <div class="mini-feature">
+                <span class="feature-no">01</span>
+                <div>
+                  <h4>Student Management</h4>
+                  <p>Add, remove, list, and search student records.</p>
+                </div>
+              </div>
+              <div class="mini-feature">
+                <span class="feature-no">02</span>
+                <div>
+                  <h4>Course Management</h4>
+                  <p>Store course code, course name, credit hour, and maximum seats.</p>
+                </div>
+              </div>
+              <div class="mini-feature">
+                <span class="feature-no">03</span>
+                <div>
+                  <h4>Registration Management</h4>
+                  <p>Register students to courses with validation against duplicates and full seats.</p>
+                </div>
+              </div>
+              <div class="mini-feature">
+                <span class="feature-no">04</span>
+                <div>
+                  <h4>Academic Purpose</h4>
+                  <p>Applies OOP, arrays, loops, methods, and error handling learned in BIK10503.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4 -->
+      <section class="slide" data-title="Problem Background">
+        <img class="corner-logo" src="assets/logo.png" alt="UTHM Logo" />
+        <div class="section-intro animate">
+          <div class="eyebrow">SLIDE 04</div>
+          <h2>Problem <span>Background</span></h2>
+          <p>Why this system is needed and what happens if it is not developed.</p>
+        </div>
+
+        <div class="cards-grid four animate">
+          <article class="problem-card">
+            <div class="problem-icon">01</div>
+            <h3>Manual registration is slow</h3>
+            <p>Without the system, users need more time to check student IDs, course codes, and registration status manually.</p>
+          </article>
+          <article class="problem-card">
+            <div class="problem-icon">02</div>
+            <h3>Higher chance of duplicate data</h3>
+            <p>Repeated student records and duplicated course registrations may happen when there is no structured computerized process.</p>
+          </article>
+          <article class="problem-card">
+            <div class="problem-icon">03</div>
+            <h3>Difficult course capacity checking</h3>
+            <p>Without an automated system, it becomes difficult to monitor whether a course is full or still has available seats.</p>
+          </article>
+          <article class="problem-card">
+            <div class="problem-icon">04</div>
+            <h3>Searching becomes inefficient</h3>
+            <p>Finding a specific student, course, or registration record is harder, slower, and more prone to mistakes.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Slide 5 -->
+      <section class="slide" data-title="Objectives">
+        <img class="corner-logo" src="assets/logo.png" alt="UTHM Logo" />
+        <div class="section-intro animate">
+          <div class="eyebrow">SLIDE 05</div>
+          <h2>Project <span>Objectives</span></h2>
+          <p>The main goals of the system in a short and presentation-friendly format.</p>
+        </div>
+
+        <div class="objective-layout animate">
+          <div class="objective-highlight">
+            <span class="quote-mark">“</span>
+            <p>To develop a system that can manage student, course, and registration records efficiently using Java and Object-Oriented Programming concepts.</p>
+          </div>
+
+          <div class="objective-list-wrap">
+            <div class="objective-item">
+              <span class="tick">✓</span>
+              <p>To develop a Java-based course registration system.</p>
+            </div>
+            <div class="objective-item">
+              <span class="tick">✓</span>
+              <p>To manage records through insert, remove, list, and search functions.</p>
+            </div>
+            <div class="objective-item">
+              <span class="tick">✓</span>
+              <p>To apply OOP concepts such as classes, objects, inheritance, encapsulation, and methods.</p>
+            </div>
+            <div class="objective-item">
+              <span class="tick">✓</span>
+              <p>To use arrays as the main data structure for storing records.</p>
+            </div>
+            <div class="objective-item">
+              <span class="tick">✓</span>
+              <p>To handle invalid user input safely using simple try-catch error handling.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 6 -->
+      <section class="slide" data-title="Methodology">
+        <img class="corner-logo" src="assets/logo.png" alt="UTHM Logo" />
+        <div class="section-intro animate">
+          <div class="eyebrow">SLIDE 06</div>
+          <h2>Methodology & <span>System Design</span></h2>
+          <p>UML structure, main functions, Java tools, and the approach used in the program.</p>
+        </div>
+
+        <div class="method-grid">
+          <div class="panel glass-panel animate">
+            <h3 class="panel-title">Main design approach</h3>
+            <div class="info-chip-row">
+              <span class="info-chip">OOP</span>
+              <span class="info-chip">Arrays</span>
+              <span class="info-chip">Scanner</span>
+              <span class="info-chip">do-while</span>
+              <span class="info-chip">switch</span>
+              <span class="info-chip">try-catch</span>
+            </div>
+
+            <div class="method-cards">
+              <div class="mini-card">
+                <h4>Classes Used</h4>
+                <p>Person, Student, Course, Registration, CourseRegistrationSystem, and Main.</p>
+              </div>
+              <div class="mini-card">
+                <h4>Data Storage</h4>
+                <p>Fixed-size arrays store Student[], Course[], and Registration[] records together with counters.</p>
+              </div>
+              <div class="mini-card">
+                <h4>Insertion & Removal</h4>
+                <p>Add functions check duplicates. Remove functions shift array elements to the left to keep records continuous.</p>
+              </div>
+              <div class="mini-card">
+                <h4>Validation Logic</h4>
+                <p>Registration checks student existence, course existence, duplicate registration, and seat availability.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel uml-panel animate">
+            <img src="assets/uml-course-registration-cropped.png" alt="UML Class Diagram">
+            <div class="uml-caption">UML Class Diagram of the UTHM Course Registration System</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 7 -->
+      <section class="slide" data-title="Results">
+        <img class="corner-logo" src="assets/logo.png" alt="UTHM Logo" />
+        <div class="section-intro animate">
+          <div class="eyebrow">SLIDE 07</div>
+          <h2>Results & <span>System Demonstration</span></h2>
+          <p>A simple step-by-step view of how the program runs and what it produces.</p>
+        </div>
+
+        <div class="demo-layout">
+          <div class="panel chrome-panel animate">
+            <div class="panel-top">
+              <span class="dot gold"></span>
+              <span class="dot red"></span>
+              <span class="dot white"></span>
+              <span class="filename">Main.java</span>
+            </div>
+            <div class="terminal-flow">
+              <div class="terminal-step"><span>01</span><p>Program starts and shows the <strong>Main Menu</strong>.</p></div>
+              <div class="terminal-step"><span>02</span><p>User adds a <strong>student record</strong> with ID, name, email, program, and semester.</p></div>
+              <div class="terminal-step"><span>03</span><p>User adds a <strong>course record</strong> with code, name, credit hour, and max seats.</p></div>
+              <div class="terminal-step"><span>04</span><p>User registers a student into a course after validation checks pass.</p></div>
+              <div class="terminal-step"><span>05</span><p>The system lists all registrations or selected registrations by student.</p></div>
+              <div class="terminal-step"><span>06</span><p>User removes a registration and exits the system successfully.</p></div>
+            </div>
+          </div>
+
+          <div class="panel result-panel animate">
+            <h3 class="panel-title">Output summary</h3>
+            <div class="result-badges">
+              <span class="badge success">Add Student</span>
+              <span class="badge success">Search Student</span>
+              <span class="badge success">Add Course</span>
+              <span class="badge success">Search Course</span>
+              <span class="badge success">Register Course</span>
+              <span class="badge success">List All</span>
+              <span class="badge success">Remove Registration</span>
+            </div>
+
+            <div class="result-snippet">
+<pre><code>=== UTHM COURSE REGISTRATION SYSTEM ===
+1. Add Student
+2. Remove Student
+3. Search Student
+4. List All Students
+5. Add Course
+6. Register Student to Course
+...
+
+> Student added successfully
+> Course added successfully
+> Registration created successfully
+> Listing records completed</code></pre>
+            </div>
+
+            <div class="mini-note">
+              <strong>Result:</strong> The system compiles and runs according to requirements and demonstrates the required features clearly.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 8 -->
+      <section class="slide" data-title="Conclusion">
+        <img class="corner-logo" src="assets/logo.png" alt="UTHM Logo" />
+        <div class="section-intro animate">
+          <div class="eyebrow">SLIDE 08</div>
+          <h2>Conclusion & <span>Thank You</span></h2>
+          <p>Final summary of what the group developed and learned.</p>
+        </div>
+
+        <div class="conclusion-layout">
+          <div class="panel glass-panel animate">
+            <h3 class="panel-title">What we developed</h3>
+            <ul class="bullet-list compact">
+              <li>A complete Java console application for course registration management.</li>
+              <li>A system that supports adding, removing, searching, listing, and registering records.</li>
+              <li>An organized mini-project that demonstrates the practical use of OOP and arrays.</li>
+            </ul>
+          </div>
+
+          <div class="panel glass-panel animate">
+            <h3 class="panel-title">What we learned</h3>
+            <ul class="bullet-list compact">
+              <li>How to apply classes, inheritance, encapsulation, loops, methods, and validation in a real project.</li>
+              <li>How to manage records using arrays and counters.</li>
+              <li>How teamwork, communication, and presentation skills support software development.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="thank-you-block animate">
+          <h3>Thank You</h3>
+          <p>Prepared for <strong>Dr. Nur Ariffin Bin Mohd Zin</strong></p>
+          <span>Questions & Answers</span>
+        </div>
+      </section>
+    </main>
+
+    <div class="nav-wrap">
+      <button class="nav-btn" id="prevBtn" aria-label="Previous slide">←</button>
+      <div class="nav-center">
+        <div id="dots"></div>
+        <div id="counter">01 / 08</div>
+      </div>
+      <button class="nav-btn" id="nextBtn" aria-label="Next slide">→</button>
+    </div>
+
+    <div class="hint-bar">Use ← → or Space to navigate</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
